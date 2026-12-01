@@ -31,6 +31,7 @@ body {
   align-items: center;
   width: 100vw;
   height: 95vh;
+  font-family:var(--font-family);
 }
 main {
   display: flex;
@@ -113,4 +114,13 @@ a > img:hover {
     grid-template-columns: 1fr 2fr 1/2fr 1fr;
     grid-template-areas: ". one two .";
   }
+}
+.sum{
+  position: absolute;
+  top:2rem;
+  right: 2rem;
+  background-color: gray;
+  font-size:2rem;
+  padding: var(--Space2);
+  border-radius: var(--Space1);
 }
